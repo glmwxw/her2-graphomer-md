@@ -1,0 +1,36 @@
+{
+  "esm": "esm2_t30_150M_UR50D",
+  "esm_frozen": true,
+  "per_chain_context_max": 1000,
+  "overlap": 128,
+  "max_segment_tokens_per_partner": 64,
+  "configs": [
+    {
+      "hidden": 32,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.4,
+      "lr": 0.0001
+    },
+    {
+      "hidden": 64,
+      "layers": 1,
+      "heads": 4,
+      "dropout": 0.4,
+      "lr": 0.0001
+    }
+  ],
+  "seeds": [
+    42,
+    2026
+  ],
+  "max_epochs": 100,
+  "early_stopping_patience": 15,
+  "selection": "mean over validation protein groups of rate MAE + 0.25 logKD MAE",
+  "data_sha256": "9e4ace7145e20a368e8688d1a32098bfed771142b19638101fccf78186253907",
+  "group_weight": "inverse group size",
+  "weight_decay": 0.05,
+  "rate_loss": "training-standard-deviation normalized",
+  "ratio_loss_weight": 0.1,
+  "caveat": "Round2 retrospective development; prior test results already inspected; no fresh independent validation"
+}

@@ -1,0 +1,10 @@
+{
+  "strict_checkpoint_load": true,
+  "candidate_rows": 16,
+  "max_abs_log10_replay_error": 4.76837158203125e-07,
+  "tolerance": 0.0001,
+  "passed": true,
+  "python": "3.9.18 (main, Sep 11 2023, 13:41:44) \n[GCC 11.2.0]",
+  "torch": "2.1.2+cu121",
+  "numpy": "1.26.2"
+}

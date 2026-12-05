@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "config": 0,
+      "seed": 42,
+      "checkpoint": "graphomer_c0_seed42.pt",
+      "best_epoch": 16,
+      "score": 0.7799161672592163
+    },
+    {
+      "config": 0,
+      "seed": 2026,
+      "checkpoint": "graphomer_c0_seed2026.pt",
+      "best_epoch": 24,
+      "score": 0.858365535736084
+    },
+    {
+      "config": 1,
+      "seed": 42,
+      "checkpoint": "graphomer_c1_seed42.pt",
+      "best_epoch": 12,
+      "score": 0.740103542804718
+    },
+    {
+      "config": 1,
+      "seed": 2026,
+      "checkpoint": "graphomer_c1_seed2026.pt",
+      "best_epoch": 13,
+      "score": 0.6673411130905151
+    }
+  ],
+  "selected_config": 1
+}
