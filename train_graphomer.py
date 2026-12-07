@@ -53,7 +53,7 @@ def seed(n):
 
 try:
     rows=load_csv(root/"data/curated_kinetics.csv")
-    candidates=load_csv(root/"data/candidates.csv")
+    candidates=load_csv(root/"candidates.csv")
     splits={s:np.array([i for i,r in enumerate(rows) if r["split"]==s],dtype=int)
             for s in ["train","validation","test","historical_external"]}
     assert all(len(v)>0 for v in splits.values())
